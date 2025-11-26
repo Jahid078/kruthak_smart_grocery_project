@@ -1,0 +1,2 @@
+-keep class com.kruthak.smartgrocery.** { *; }
+-dontwarn com.google.mlkit.**
